@@ -330,7 +330,7 @@ const he: Dictionary = {
     {
       id: "siftt",
       kind: "work",
-      role: "מפתחת Full-Stack",
+      role: "מפתחת תוכנה",
       org: "DealFlow · Siftt AI",
       period: "2026 – היום",
       points: [
@@ -624,7 +624,7 @@ const en: Dictionary = {
     {
       id: "siftt",
       kind: "work",
-      role: "Full-Stack Developer",
+      role: "Software Developer",
       org: "DealFlow · Siftt AI",
       period: "2026 – Present",
       points: [
